@@ -40,6 +40,7 @@ Chorus works with any MPRIS-compatible player, but not all players implement MPR
 | VLC | :x:[^1] | :white_check_mark: | |
 | Rufin | :x:[^1] | :white_check_mark: | |
 | Gapless | :x:[^1] | :warning: | |
+| Strawberry | :x:[^1] | ✅ | |
 
 *Missing a player? [Add it](https://github.com/f1nniboy/chorus/edit/main/README.md).*
 
